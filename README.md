@@ -29,3 +29,4 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=harshvisoni24&" alt="harshvisoni24" /></p>
 
+![Profile views](https://komarev.com/ghpvc/?username=harshvisoni24)
